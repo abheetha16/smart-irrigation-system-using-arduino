@@ -91,6 +91,12 @@ The system continuously reads sensor values:
 * LED indicates irrigation status
 
 ---
+## Demonstration Video
+
+
+https://github.com/user-attachments/assets/7415edf5-02b1-4995-a5cf-67c695f88a2d
+
+
 
 ## Advantages
 

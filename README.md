@@ -25,7 +25,7 @@ The Smart Irrigation System is an embedded system designed to automate the proce
 * LED (as pump indicator)
 * 220Ω Resistor
 * Jumper wires
-* Breadboard (optional)
+* Breadboard 
 
 ---
 
